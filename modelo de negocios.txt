@@ -1,0 +1,20 @@
+que ofrecemos que alguien este dispuesto a pagar?
+
+comenzaremos vendiendo productos terminados y finales, nada de complejo en exceso.
+
+
+desarrollaremos landing pages basicas, completas e institucionales(multiples paginas), nuestro producto minimo sera mas completo y util
+que el produucto gratis que se consigue con los servicios de ecomerce como tiendanube.
+
+ofreceremos el setup inicial y mantenimiento o modificaciones de tiendanube, el cliente puede tener la version gratuita de tiendanube
+o las versiones de pago, en ese caso lo abona el cliente y nosotros solo lo instalamos.
+
+teniendo esos dos servicios y ofrecerlos nos va a permitir entrar al mercado, a diferencia de aquellos que elijan usar tiendanube ellos mismos
+y no comprar nuestras paginas o nuestro servicio de setup de tiendanube se veran limitados con que ofrece tiendanube en cada plan, en cambio nosotros
+no tenemos ningun limite en lo que podemos ofrecer y desplegar en una pagina web.
+
+
+una vez que hayamos entrado al mercado y vendido nuestras paginas empezaremos a trabajar en servicios logicos, primero con las utiles y a la vez
+"sencillos" de desarrollar y poco a poco los vamos a integrar a las paginas.
+
+el paso definitivo es vender servicios backend que puedan integrarse a cualquier pagina o entorno
